@@ -1,2 +1,3 @@
 # DataBase_Learning
-some notes forDataBase
+A repository for DataBase Learning
+
